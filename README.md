@@ -6,6 +6,8 @@
 
 ![Thumbnail of cayman](thumbnail.png)
 
+> Looking for detailed configuration, components, and Sass APIs? See the **[Cayman Theme Reference](docs/REFERENCE.md)**.
+
 ## Usage
 
 To use the Cayman theme:
